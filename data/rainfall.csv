@@ -1,0 +1,29 @@
+cat > data/rainfall.csv << 'EOF'
+county,month,rainfall_mm,flood_events
+Garissa,2026-01,12.5,0
+Garissa,2026-02,8.0,0
+Garissa,2026-03,45.2,0
+Garissa,2026-04,160.4,1
+Garissa,2026-05,95.0,0
+Garissa,2026-06,20.1,0
+Kisumu,2026-01,60.0,0
+Kisumu,2026-02,70.5,0
+Kisumu,2026-03,120.3,0
+Kisumu,2026-04,210.8,2
+Kisumu,2026-05,180.2,1
+Kisumu,2026-06,90.4,0
+Nakuru,2026-01,30.0,0
+Nakuru,2026-02,25.5,0
+Nakuru,2026-03,80.0,0
+Nakuru,2026-04,140.6,0
+Nakuru,2026-05,110.9,0
+Nakuru,2026-06,55.0,0
+Kiambu,2026-01,40.2,0
+Kiambu,2026-02,35.0,0
+Kiambu,2026-03,95.7,0
+Kiambu,2026-04,175.3,1
+Kiambu,2026-05,130.0,0
+Kiambu,2026-06,n/a,0
+Garissa,2026-04,160.4,1
+ kisumu ,2026-07,,0
+EOF
