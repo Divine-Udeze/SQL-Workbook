@@ -1,4 +1,3 @@
-cat > data/rainfall.csv << 'EOF'
 county,month,rainfall_mm,flood_events
 Garissa,2026-01,12.5,0
 Garissa,2026-02,8.0,0
@@ -26,4 +25,3 @@ Kiambu,2026-05,130.0,0
 Kiambu,2026-06,n/a,0
 Garissa,2026-04,160.4,1
  kisumu ,2026-07,,0
-EOF
