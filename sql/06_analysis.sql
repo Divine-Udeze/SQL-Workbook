@@ -1,4 +1,5 @@
 -- Clean table with real types, duplicates removed
+DROP VIEW IF EXISTS county_month_summary;
 DROP TABLE IF EXISTS rainfall;
 
 CREATE TABLE rainfall AS
